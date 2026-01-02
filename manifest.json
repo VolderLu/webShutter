@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Fixed Region Screenshot",
+  "version": "0.1.3",
+  "description": "圈選一次截圖區域，之後一鍵固定截同一塊，自動複製到剪貼簿並儲存",
+  "action": {
+    "default_title": "Capture Fixed Region"
+  },
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "downloads",
+    "offscreen"
+  ],
+  "commands": {
+    "capture": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Capture fixed region"
+    },
+    "reselect": {
+      "suggested_key": {
+        "default": "Alt+Shift+R"
+      },
+      "description": "Reselect region"
+    }
+  },
+  "options_page": "options.html"
+}
